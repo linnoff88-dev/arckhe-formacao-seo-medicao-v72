@@ -144,12 +144,12 @@
             "html": "<table><tr><th>semana</th><th>total</th><th>marca</th><th>sin marca</th><th>anónimas</th><th>consultas sin marca</th></tr><tr><td>16–22/09</td><td>104/437</td><td>79/245</td><td>0/8</td><td>25/184</td><td>3</td></tr><tr><td>24–30/09</td><td>77/820</td><td>57/220</td><td>0/54</td><td>20/546</td><td>29</td></tr><tr><td>27/09–03/10</td><td>87/817</td><td>68/288</td><td>0/55</td><td>19/474</td><td>36</td></tr><tr><td>28/09–04/10</td><td>77/708</td><td>60/253</td><td>0/47</td><td>17/408</td><td>30</td></tr><tr><td>05–11/10</td><td>114/702</td><td>87/238</td><td>0/157</td><td>27/307</td><td>51</td></tr></table><p>Clics/impresiones. Archivo real de ARCKHÉSEO (2026).</p>"
           },
           {
-            "rot": "resumo.csv de ARCKHÉ.pro",
+            "rot": "resumo.csv de ARCKHÉ AI",
             "html": "<table><tr><th>semana</th><th>total</th><th>marca</th><th>sin marca</th><th>anónimas</th><th>consultas sin marca</th></tr><tr><td>16–22/09</td><td>6/112</td><td>4/61</td><td>0/5</td><td>2/46</td><td>2</td></tr><tr><td>24–30/09</td><td>2/198</td><td>1/67</td><td>0/8</td><td>1/123</td><td>4</td></tr><tr><td>27/09–03/10</td><td>5/232</td><td>4/98</td><td>0/15</td><td>1/119</td><td>9</td></tr><tr><td>28/09–04/10</td><td>4/201</td><td>4/89</td><td>0/14</td><td>0/98</td><td>8</td></tr><tr><td>05–11/10</td><td>11/761</td><td>5/116</td><td><b>2/293</b></td><td>4/352</td><td>52</td></tr></table>"
           },
           {
             "rot": "Cómo leerlo",
-            "html": "<ul><li><b>ARCKHÉ AI</b>: impresiones sin marca de 8 a 157 y consultas sin marca de 3 a 51 en cuatro semanas.</li><li><b>Pero los clics sin marca de club siguen en 0.</b> Gente nueva está viendo el sitio; todavía no está haciendo clic.</li><li><b>ARCKHÉ.pro</b>: los 2 primeros clics sin marca en la semana del 05 al 11/10, de búsquedas como \"curso jev\".</li></ul>"
+            "html": "<ul><li><b>ARCKHÉ AI</b>: impresiones sin marca de 8 a 157 y consultas sin marca de 3 a 51 en cuatro semanas.</li><li><b>Pero los clics sin marca de club siguen en 0.</b> Gente nueva está viendo el sitio; todavía no está haciendo clic.</li><li><b>ARCKHÉ AI</b>: los 2 primeros clics sin marca en la semana del 05 al 11/10, de búsquedas como \"curso jev\".</li></ul>"
           }
         ]
       }

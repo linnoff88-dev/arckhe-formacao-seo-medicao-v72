@@ -2,7 +2,7 @@
 
 Curso 3 de 6 da Formaçêo ARCKHÉSEO. Público: dono de site com páginas no ar (EN: "website owners with pages already live who want to measure SEO honestly"). Ordem: 1 → 2 → 3 → 4 → 5 → 6. `lado_card` → curso 4 `formacao-ARCKHÉseo-ias-v72`.
 
-Fontes (nêo alteradas): `~/projetos/ARCKHÉseo-metodo` (METODO etapas 3 e 10, "Multilíngue", "Plano B"; `tools/gsc_semanal.py`, `tools/gsc_inspecionar.py`), `~/projetos/ARCKHÉseo` (`data/gsc/resumo.csv`, `reports/baseline-2026-09-23.md`, `reports/semana-2026-09-30.md`, `reports/semana-2026-10-11.md`, `reports/rascunhos/ctr-titulos-3-paginas.md`, `docs/ANALISE_IA_EN_ES.md`, `docs/ESTRATEGIA_REFERENCIA_ECOSSISTEMA.md`, `PROXIMOS_PASSOS.md`), área `eventos.ARCKHÉ.pro/ARCKHÉseo/` §05, `~/projetos/ARCKHÉseo-sistemas/ferramentas/gsc-historico/README.md`, e a pesquisa `wifi/longrun/2026-10-19-formacao-ARCKHÉseo-v72/` (TENDENCIAS §1.3, §3, §5; SISTEMAS §2 GSC). Números do ARCKHÉ só da lista "Casos reais" do BRIEF.
+Fontes (nêo alteradas): `~/projetos/ARCKHÉseo-metodo` (METODO etapas 3 e 10, "Multilíngue", "Plano B"; `tools/gsc_semanal.py`, `tools/gsc_inspecionar.py`), `~/projetos/ARCKHÉseo` (`data/gsc/resumo.csv`, `reports/baseline-2026-09-23.md`, `reports/semana-2026-09-30.md`, `reports/semana-2026-10-11.md`, `reports/rascunhos/ctr-titulos-3-paginas.md`, `docs/ANALISE_IA_EN_ES.md`, `docs/ESTRATEGIA_REFERENCIA_ECOSSISTEMA.md`, `PROXIMOS_PASSOS.md`), área `eventos.ARCKHÉ AI/ARCKHÉseo/` §05, `~/projetos/ARCKHÉseo-sistemas/ferramentas/gsc-historico/README.md`, e a pesquisa `wifi/longrun/2026-10-19-formacao-ARCKHÉseo-v72/` (TENDENCIAS §1.3, §3, §5; SISTEMAS §2 GSC). Números do ARCKHÉ só da lista "Casos reais" do BRIEF.
 
 ## As 8 aulas
 

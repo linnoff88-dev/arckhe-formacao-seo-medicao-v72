@@ -125,7 +125,7 @@
         "abas": [
           {
             "rot": "ARCKHÉ baseline (report from 09/23/2026)",
-            "html": "<table><tr><th>property</th><th>clicks</th><th>impressions</th><th>CTR</th><th>position</th></tr><tr><td>ARCKHÉ AI</td><td>787</td><td>2,301</td><td>34%</td><td>5.2</td></tr><tr><td>ARCKHÉ.pro</td><td>42</td><td>649</td><td>6.5%</td><td>8.5</td></tr></table><p>28-day window, 08/25 to 09/21/2026. In the top searches, 639 of 647 clicks were branded. Non-branded searches: 8 clicks and 72 impressions.</p>"
+            "html": "<table><tr><th>property</th><th>clicks</th><th>impressions</th><th>CTR</th><th>position</th></tr><tr><td>ARCKHÉ AI</td><td>787</td><td>2,301</td><td>34%</td><td>5.2</td></tr><tr><td>ARCKHÉ AI</td><td>42</td><td>649</td><td>6.5%</td><td>8.5</td></tr></table><p>28-day window, 08/25 to 09/21/2026. In the top searches, 639 of 647 clicks were branded. Non-branded searches: 8 clicks and 72 impressions.</p>"
           },
           {
             "rot": "How to read it",
@@ -245,7 +245,7 @@
         },
         {
           "t": "ARCKHÉSEO Area in Eventos",
-          "href": "https://eventos.ARCKHÉ.pro/ARCKHÉseo/",
+          "href": "https://eventos.ARCKHÉ AI/ARCKHÉseo/",
           "icone": "camadas"
         }
       ]

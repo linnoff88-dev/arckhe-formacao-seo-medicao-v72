@@ -61,7 +61,7 @@
       "saida": {
         "selo": "real",
         "abas": [
-          {"rot": "Base do ARCKHÉ (relatório de 23/09/2026)", "html": "<table><tr><th>propriedade</th><th>cliques</th><th>impressões</th><th>CTR</th><th>posiçêo</th></tr><tr><td>ARCKHÉ AI</td><td>787</td><td>2.301</td><td>34%</td><td>5,2</td></tr><tr><td>ARCKHÉ.pro</td><td>42</td><td>649</td><td>6,5%</td><td>8,5</td></tr></table><p>Janela de 28 dias, 25/08 a 21/09/2026. Nas buscas principais, 639 de 647 cliques eram de marca. Buscas genéricas: 8 cliques e 72 impressões.</p>"},
+          {"rot": "Base do ARCKHÉ (relatório de 23/09/2026)", "html": "<table><tr><th>propriedade</th><th>cliques</th><th>impressões</th><th>CTR</th><th>posiçêo</th></tr><tr><td>ARCKHÉ AI</td><td>787</td><td>2.301</td><td>34%</td><td>5,2</td></tr><tr><td>ARCKHÉ AI</td><td>42</td><td>649</td><td>6,5%</td><td>8,5</td></tr></table><p>Janela de 28 dias, 25/08 a 21/09/2026. Nas buscas principais, 639 de 647 cliques eram de marca. Buscas genéricas: 8 cliques e 72 impressões.</p>"},
           {"rot": "Como ler", "html": "<ul><li><b>CTR de 34%</b> é alto porque quem busca o nome clica no próprio site.</li><li><b>8 cliques sem marca</b> em 28 dias: esse é o ponto de partida real.</li><li>Meta da base: medir só o sem marca, porque a marca domina o total e esconde o efeito das páginas novas.</li></ul>"}
         ]
       }
@@ -113,7 +113,7 @@
       "links": [
         {"t": "Método ARCKHÉSEO, etapa 3: mediçêo que separa a marca", "href": "https://github.com/linnoff88-dev/ARCKHÉseo-metodo/blob/main/docs/METODO.md", "icone": "arquivo"},
         {"t": "Search Console: relatório de desempenho (ajuda do Google)", "href": "https://support.google.com/webmasters/answer/7576553", "icone": "grafico"},
-        {"t": "Área ARCKHÉSEO no Eventos", "href": "https://eventos.ARCKHÉ.pro/ARCKHÉseo/", "icone": "camadas"}
+        {"t": "Área ARCKHÉSEO no Eventos", "href": "https://eventos.ARCKHÉ AI/ARCKHÉseo/", "icone": "camadas"}
       ]
     }
   ]
