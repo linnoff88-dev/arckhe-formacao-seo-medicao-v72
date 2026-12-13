@@ -44,7 +44,7 @@
       "passos": [
         {"titulo": "Semanal", "sub": "mesmo dia",
          "texto": ["Escolha um dia e uma hora fixos. Rode o export (ou a planilha), inspecione as URLs-chave e anote uma decisão.", "Uma decisão por semana basta: trocar um título, escrever uma pauta, reforçar uma página."],
-         "exemplo": {"rot": "No INEMA", "texto": "O relatório semanal roda toda terça de manhã e só gera arquivos; quem decide e publica é uma pessoa."}},
+         "exemplo": {"rot": "No ARCKHÉ AI", "texto": "O relatório semanal roda toda terça de manhã e só gera arquivos; quem decide e publica é uma pessoa."}},
         {"titulo": "Mensal", "sub": "a bateria",
          "texto": ["Rode as mesmas 20 a 30 perguntas nos mesmos assistentes, em janela anônima, e anote se o seu site aparece, com qual endereço e quem aparece no lugar.", "Ferramenta paga de \"share of voice\" é amostra, não nota oficial. Modelo local não mede o que as IAs reais respondem."]},
         {"titulo": "Plano B", "sub": "dia 30 a 60",
@@ -68,7 +68,7 @@
       "saida": {
         "selo": "simulacao",
         "abas": [
-          {"rot": "Bateria mensal (modelo de planilha)", "html": "<table><tr><th>data</th><th>assistente</th><th>pergunta</th><th>citou o site?</th><th>endereço</th><th>quem apareceu</th></tr><tr><td>01/11</td><td>ChatGPT</td><td>como escolher argila para iniciantes</td><td>não</td><td>-</td><td>loja X</td></tr><tr><td>01/11</td><td>Perplexity</td><td>como escolher argila para iniciantes</td><td>sim</td><td>/argila-iniciantes/</td><td>-</td></tr></table><p>Exemplo inventado. No INEMA, a rodada de julho/2026 deu 0 de 48 respostas neutras no Claude: o zero também é um número para guardar.</p>"},
+          {"rot": "Bateria mensal (modelo de planilha)", "html": "<table><tr><th>data</th><th>assistente</th><th>pergunta</th><th>citou o site?</th><th>endereço</th><th>quem apareceu</th></tr><tr><td>01/11</td><td>ChatGPT</td><td>como escolher argila para iniciantes</td><td>não</td><td>-</td><td>loja X</td></tr><tr><td>01/11</td><td>Perplexity</td><td>como escolher argila para iniciantes</td><td>sim</td><td>/argila-iniciantes/</td><td>-</td></tr></table><p>Exemplo inventado. No ARCKHÉ AI, a rodada de julho/2026 deu 0 de 48 respostas neutras no Claude: o zero também é um número para guardar.</p>"},
           {"rot": "Por que arquivar", "html": "<ul><li>O Search Console guarda uns 16 meses de desempenho.</li><li>Sem arquivo, em 2028 você não consegue comparar com 2026.</li><li>O gsc-historico usa o mesmo formato do gsc_semanal.py e nunca apaga nada.</li></ul>"}
         ]
       }
@@ -108,7 +108,7 @@
             {"t": "Então troque todos os títulos hoje.", "vai": "posicao", "nota": 1,
              "comenta": "Pode ser a resposta, mas sem ver consultas e posição é chute. E trocar tudo junto impede medir."},
             {"t": "Zero clique é fracasso. Apague as páginas.", "vai": "fim-apagou", "nota": 0,
-             "comenta": "Você jogou fora o primeiro sinal. No INEMA, o sem marca começou exatamente assim: impressões subindo e 0 clique."}
+             "comenta": "Você jogou fora o primeiro sinal. No ARCKHÉ AI, o sem marca começou exatamente assim: impressões subindo e 0 clique."}
           ]
         },
         "posicao": {
@@ -217,10 +217,10 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "gsc-historico: o Search Console guardado para sempre", "href": "https://github.com/inematds/inemaseo-sistemas/tree/main/ferramentas/gsc-historico", "icone": "pasta"},
-        {"t": "inemaseo-sistemas (ferramentas abertas)", "href": "https://github.com/inematds/inemaseo-sistemas", "icone": "git"},
-        {"t": "Método inemaSEO: Plano B", "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md", "icone": "arquivo"},
-        {"t": "Próximo: inemaSEO 4 · Nas IAs", "href": "https://inematds.github.io/formacao-inemaseo-ias-v72/", "icone": "seta"}
+        {"t": "gsc-historico: o Search Console guardado para sempre", "href": "https://github.com/linnoff88-dev/inemaseo-sistemas/tree/main/ferramentas/gsc-historico", "icone": "pasta"},
+        {"t": "inemaseo-sistemas (ferramentas abertas)", "href": "https://github.com/linnoff88-dev/inemaseo-sistemas", "icone": "git"},
+        {"t": "Método inemaSEO: Plano B", "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md", "icone": "arquivo"},
+        {"t": "Próximo: inemaSEO 4 · Nas IAs", "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-medicao-v72/formacao-inemaseo-ias-v72/", "icone": "seta"}
       ]
     }
   ]

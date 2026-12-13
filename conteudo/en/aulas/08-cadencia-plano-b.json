@@ -88,7 +88,7 @@
             "One decision per week is enough: change a title, write a topic, strengthen a page."
           ],
           "exemplo": {
-            "rot": "At INEMA",
+            "rot": "At ARCKHÉ AI",
             "texto": "The weekly report runs every Tuesday morning and only generates files; a person decides and publishes."
           }
         },
@@ -144,7 +144,7 @@
         "abas": [
           {
             "rot": "Monthly battery (spreadsheet template)",
-            "html": "<table><tr><th>date</th><th>assistant</th><th>question</th><th>cited the site?</th><th>address</th><th>who showed up</th></tr><tr><td>01/11</td><td>ChatGPT</td><td>how to choose clay for beginners</td><td>no</td><td>-</td><td>store X</td></tr><tr><td>01/11</td><td>Perplexity</td><td>how to choose clay for beginners</td><td>yes</td><td>/argila-iniciantes/</td><td>-</td></tr></table><p>Made-up example. At INEMA, the July/2026 round gave 0 out of 48 neutral answers on Claude: zero is also a number worth keeping.</p>"
+            "html": "<table><tr><th>date</th><th>assistant</th><th>question</th><th>cited the site?</th><th>address</th><th>who showed up</th></tr><tr><td>01/11</td><td>ChatGPT</td><td>how to choose clay for beginners</td><td>no</td><td>-</td><td>store X</td></tr><tr><td>01/11</td><td>Perplexity</td><td>how to choose clay for beginners</td><td>yes</td><td>/argila-iniciantes/</td><td>-</td></tr></table><p>Made-up example. At ARCKHÉ AI, the July/2026 round gave 0 out of 48 neutral answers on Claude: zero is also a number worth keeping.</p>"
           },
           {
             "rot": "Why archive",
@@ -222,7 +222,7 @@
               "t": "Zero clicks is a failure. Delete the pages.",
               "vai": "fim-apagou",
               "nota": 0,
-              "comenta": "You threw away the first sign. At INEMA, non-branded started exactly like this: impressions rising and 0 clicks."
+              "comenta": "You threw away the first sign. At ARCKHÉ AI, non-branded started exactly like this: impressions rising and 0 clicks."
             }
           ]
         },
@@ -506,22 +506,22 @@
       "links": [
         {
           "t": "gsc-historico: Search Console kept forever",
-          "href": "https://github.com/inematds/inemaseo-sistemas/tree/main/ferramentas/gsc-historico",
+          "href": "https://github.com/linnoff88-dev/inemaseo-sistemas/tree/main/ferramentas/gsc-historico",
           "icone": "pasta"
         },
         {
           "t": "inemaseo-sistemas (open tools)",
-          "href": "https://github.com/inematds/inemaseo-sistemas",
+          "href": "https://github.com/linnoff88-dev/inemaseo-sistemas",
           "icone": "git"
         },
         {
           "t": "inemaSEO method: Plan B",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md",
           "icone": "arquivo"
         },
         {
           "t": "Next: inemaSEO 4 · In the AIs",
-          "href": "https://inematds.github.io/formacao-inemaseo-ias-v72/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-medicao-v72/formacao-inemaseo-ias-v72/",
           "icone": "seta"
         }
       ]

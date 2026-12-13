@@ -94,8 +94,8 @@
             "One well-chosen goal is worth more than ten events nobody looks at."
           ],
           "exemplo": {
-            "rot": "At INEMA",
-            "texto": "The method includes the \"Join the community\" event with the source page. In INEMA's analytics (Plausible), this goal was still listed as pending in October 2026. The goal is the part that most often gets pushed back; put it on your calendar."
+            "rot": "At ARCKHÉ AI",
+            "texto": "The method includes the \"Join the community\" event with the source page. In ARCKHÉ AI's analytics (Plausible), this goal was still listed as pending in October 2026. The goal is the part that most often gets pushed back; put it on your calendar."
           }
         },
         {
@@ -270,7 +270,7 @@
         },
         {
           "t": "inemaSEO method: step 3",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md",
           "icone": "arquivo"
         }
       ]

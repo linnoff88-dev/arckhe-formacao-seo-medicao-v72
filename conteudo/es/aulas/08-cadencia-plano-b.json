@@ -88,7 +88,7 @@
             "Una decisión por semana basta: cambiar un título, escribir un tema, reforzar una página."
           ],
           "exemplo": {
-            "rot": "En INEMA",
+            "rot": "En ARCKHÉ AI",
             "texto": "El reporte semanal corre todos los martes por la mañana y solo genera archivos; quien decide y publica es una persona."
           }
         },
@@ -144,7 +144,7 @@
         "abas": [
           {
             "rot": "Rutina mensual (modelo de hoja de cálculo)",
-            "html": "<table><tr><th>fecha</th><th>asistente</th><th>pregunta</th><th>¿citó el sitio?</th><th>dirección</th><th>quién apareció</th></tr><tr><td>01/11</td><td>ChatGPT</td><td>cómo elegir arcilla para principiantes</td><td>no</td><td>-</td><td>tienda X</td></tr><tr><td>01/11</td><td>Perplexity</td><td>cómo elegir arcilla para principiantes</td><td>sí</td><td>/argila-iniciantes/</td><td>-</td></tr></table><p>Ejemplo inventado. En INEMA, la ronda de julio/2026 dio 0 de 48 respuestas neutras en Claude: el cero también es un número que vale la pena guardar.</p>"
+            "html": "<table><tr><th>fecha</th><th>asistente</th><th>pregunta</th><th>¿citó el sitio?</th><th>dirección</th><th>quién apareció</th></tr><tr><td>01/11</td><td>ChatGPT</td><td>cómo elegir arcilla para principiantes</td><td>no</td><td>-</td><td>tienda X</td></tr><tr><td>01/11</td><td>Perplexity</td><td>cómo elegir arcilla para principiantes</td><td>sí</td><td>/argila-iniciantes/</td><td>-</td></tr></table><p>Ejemplo inventado. En ARCKHÉ AI, la ronda de julio/2026 dio 0 de 48 respuestas neutras en Claude: el cero también es un número que vale la pena guardar.</p>"
           },
           {
             "rot": "Por qué archivar",
@@ -222,7 +222,7 @@
               "t": "Cero clics es un fracaso. Borra las páginas.",
               "vai": "fim-apagou",
               "nota": 0,
-              "comenta": "Tiraste la primera señal. En INEMA, lo sin marca empezó exactamente así: impresiones subiendo y 0 clics."
+              "comenta": "Tiraste la primera señal. En ARCKHÉ AI, lo sin marca empezó exactamente así: impresiones subiendo y 0 clics."
             }
           ]
         },
@@ -506,22 +506,22 @@
       "links": [
         {
           "t": "gsc-historico: el Search Console guardado para siempre",
-          "href": "https://github.com/inematds/inemaseo-sistemas/tree/main/ferramentas/gsc-historico",
+          "href": "https://github.com/linnoff88-dev/inemaseo-sistemas/tree/main/ferramentas/gsc-historico",
           "icone": "pasta"
         },
         {
           "t": "inemaseo-sistemas (herramientas abiertas)",
-          "href": "https://github.com/inematds/inemaseo-sistemas",
+          "href": "https://github.com/linnoff88-dev/inemaseo-sistemas",
           "icone": "git"
         },
         {
           "t": "Método inemaSEO: Plan B",
-          "href": "https://github.com/inematds/inemaseo-metodo/blob/main/docs/METODO.md",
+          "href": "https://github.com/linnoff88-dev/inemaseo-metodo/blob/main/docs/METODO.md",
           "icone": "arquivo"
         },
         {
           "t": "Siguiente: inemaSEO 4 · En las IAs",
-          "href": "https://inematds.github.io/formacao-inemaseo-ias-v72/",
+          "href": "https://linnoff88-dev.github.io/arckhe-formacao-seo-medicao-v72/formacao-inemaseo-ias-v72/",
           "icone": "seta"
         }
       ]
